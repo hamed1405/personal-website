@@ -1,0 +1,569 @@
+
+/* تنظیمات عمومی */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Tahoma, Arial, sans-serif;
+    background: #f1f8f7;
+    color: #333;
+    line-height: 2;
+}
+
+/* منوی سایت */
+header {
+    background: white;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.05);
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: #168b83;
+}
+
+nav {
+    background: linear-gradient(135deg, #126b65, #168b83);
+    padding: 18px 12px;
+    text-align: center;
+    border-radius: 15px;
+    margin: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.12);
+}
+
+nav a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    padding: 10px 14px;
+    margin: 5px;
+    border-radius: 10px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background: white;
+    color: #168b83;
+    transform: translateY(-3px);
+}
+
+/* محتوای اصلی */
+main {
+    max-width: 1000px;
+    margin: 50px auto;
+    padding: 0 20px;
+}
+
+section {
+    background: white;
+    padding: 35px;
+    margin-bottom: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.04);
+}
+
+/* تمام عنوان های اصلی */
+section h2 {
+    color: #126b65;
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 25px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid #c5e5e1;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* صفحه اصلی */
+.hero {
+    text-align: center;
+    padding: 70px 25px;
+    background: #e8f5f3;
+    border-radius: 20px;
+}
+
+.hero h1 {
+    font-size: 32px;
+    color: #222;
+    margin-bottom: 10px;
+}
+
+.hero h3 {
+    color: #168b83;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    color: #555;
+    margin-bottom: 25px;
+}
+
+/* عکس پروفایل */
+.profile {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid white;
+    display: block;
+    margin: 0 auto 20px;
+}
+
+/* دکمه */
+.button {
+    display: inline-block;
+    background: #168b83;
+    color: white;
+    padding: 10px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background: #106c65;
+}
+
+/* درباره من */
+#about {
+    display: block;
+    text-align: center;
+}
+
+#about p {
+    width: 100%;
+    line-height: 2;
+}
+
+/* مهارت ها */
+.skills {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.skill-box {
+    display: inline-block;
+    vertical-align: top;
+    width: 35%;
+    min-width: 230px;
+    background: #e8f5f3;
+    padding: 25px;
+    margin: 10px;
+    border-radius: 15px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+.skill-box h3 {
+    color: #168b83;
+}
+
+/* دنیای مکانیک خودرو */
+.projects {
+    text-align: center;
+    padding: 50px 30px;
+    background: white;
+    border-radius: 20px;
+    margin: 30px 0;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+}
+
+.projects p {
+    color: #444;
+    line-height: 2.2;
+    font-size: 17px;
+    max-width: 850px;
+    margin: auto;
+}
+
+/* سیستم های اصلی خودرو */
+.car-systems {
+    text-align: center;
+    padding: 50px 20px;
+    background: white;
+    border-radius: 20px;
+    margin: 30px 0;
+}
+
+.system-box {
+    display: inline-block;
+    vertical-align: top;
+    width: 300px;
+    min-width: 230px;
+    padding: 25px;
+    margin: 15px;
+    background: #e8f5f3;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.system-box img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+.system-box h3,
+.electrical-box h3,
+.cooling-box h3,
+.fuel-box h3,
+.transmission-box h3,
+.suspension-box h3 {
+    color: #168b83;
+}
+
+.system-box p,
+.electrical-box p,
+.cooling-box p,
+.fuel-box p,
+.transmission-box p,
+.suspension-box p {
+    color: #444;
+    line-height: 2;
+}
+
+.system-box:hover,
+.electrical-box:hover,
+.cooling-box:hover,
+.fuel-box:hover,
+.transmission-box:hover,
+.suspension-box:hover,
+.contact-box:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+/* برق خودرو */
+.electrical {
+    text-align: center;
+    padding: 45px 20px;
+    background: white;
+    border-radius: 20px;
+    margin: 30px 0;
+}
+
+.electrical-box {
+    display: inline-block;
+    vertical-align: top;
+    width: 300px;
+    min-width: 230px;
+    padding: 25px;
+    margin: 15px;
+    background: #e8f5f3;
+    border-radius: 15px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.electrical-box img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+/* سیستم خنک کننده */
+.cooling {
+    text-align: center;
+    padding: 45px 20px;
+}
+
+.cooling-box {
+    display: inline-block;
+    vertical-align: top;
+    width: 300px;
+    min-width: 230px;
+    padding: 25px;
+    margin: 15px;
+    background: #e8f5f3;
+    border-radius: 15px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.cooling-box img {
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+/* سوخت رسانی */
+.fuel {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.fuel-box {
+    display: inline-block;
+    vertical-align: top;
+    width: 300px;
+    min-width: 230px;
+    padding: 25px;
+    margin: 15px;
+    background: #e8f5f3;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.fuel-box img {
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+/* انتقال قدرت */
+.transmission {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.transmission-box {
+    display: inline-block;
+    vertical-align: top;
+    width: 300px;
+    min-width: 230px;
+    padding: 25px;
+    margin: 15px;
+    background: #e8f5f3;
+    border-radius: 15px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.transmission-box img {
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+/* تعلیق و فرمان */
+.suspension {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.suspension-box {
+    display: inline-block;
+    vertical-align: top;
+    width: 300px;
+    min-width: 230px;
+    padding: 25px;
+    margin: 15px;
+    background: #e8f5f3;
+    border-radius: 15px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.suspension-box img {
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+/* تماس با من */
+.contact {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.contact p {
+    color: #444;
+    line-height: 2;
+}
+
+.contact-box {
+    display: inline-block;
+    min-width: 280px;
+    padding: 25px;
+    margin-top: 20px;
+    background: #e8f5f3;
+    border-radius: 15px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.contact-box h3 {
+    color: #168b83;
+}
+
+.contact-box a {
+    color: #126b65;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* پایین سایت */
+.footer {
+    background: linear-gradient(135deg, #126b65, #168b83);
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+    margin-top: 60px;
+    border-radius: 20px 20px 0 0;
+    box-shadow: 0 -4px 18px rgba(0,0,0,0.12);
+}
+
+.footer p {
+    margin: 10px;
+    line-height: 2;
+    font-size: 15px;
+}
+
+.footer p:first-child {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.footer p:last-child {
+    opacity: 0.9;
+    border-top: 1px solid rgba(255,255,255,0.3);
+    padding-top: 15px;
+    margin-top: 18px;
+}
+
+/* نمایش در موبایل */
+@media (max-width: 650px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        margin: 10px;
+    }
+
+    nav a {
+        padding: 8px;
+        margin: 3px;
+    }
+
+    main {
+        margin: 25px auto;
+    }
+
+    section {
+        padding: 22px;
+    }
+
+    .hero h1 {
+        font-size: 24px;
+    }
+
+    .system-box,
+    .electrical-box,
+    .cooling-box,
+    .fuel-box,
+    .transmission-box,
+    .suspension-box,
+    .skill-box {
+        width: 100%;
+        min-width: 0;
+        margin: 10px 0;
+    }
+}.cooling-description h3 {
+    color: #126b65;
+    text-align: center;
+    font-size: 24px;
+    padding-bottom: 12px;
+    margin-bottom: 25px;
+    border-bottom: 2px solid #c5e5e1;
+}.system-box,
+.electrical-box,
+.cooling-box,
+.fuel-box,
+.transmission-box,
+.suspension-box,
+.skill-box {
+    transition: all 0.3s ease;
+}
+
+.system-box:hover,
+.electrical-box:hover,
+.cooling-box:hover,
+.fuel-box:hover,
+.transmission-box:hover,
+.suspension-box:hover,
+.skill-box:hover {
+    transform: translateY(-8px) scale(1.02);
+}.system-box img,
+.electrical-box img,
+.cooling-box img,
+.fuel-box img,
+.transmission-box img,
+.suspension-box img {
+    transition: transform 0.4s ease;
+}
+
+.system-box:hover img,
+.electrical-box:hover img,
+.cooling-box:hover img,
+.fuel-box:hover img,
+.transmission-box:hover img,
+.suspension-box:hover img {
+    transform: scale(1.05);
+}nav a {
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    background: white;
+    color: #126b65;
+    transform: translateY(-4px);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}.system-box:hover,
+.electrical-box:hover,
+.cooling-box:hover,
+.fuel-box:hover,
+.transmission-box:hover,
+.suspension-box:hover,
+.skill-box:hover {
+    background: #d9f0ec;
+}.back-to-top {
+    position: fixed;
+    bottom: 25px;
+    left: 25px;
+    width: 50px;
+    height: 50px;
+    background: #168b83;
+    color: white;
+    text-decoration: none;
+    font-size: 28px;
+    text-align: center;
+    line-height: 50px;
+    border-radius: 50%;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    transition: 0.3s;
+    z-index: 1000;
+}
+
+.back-to-top:hover {
+    background: #126b65;
+    transform: translateY(-5px);
+}
